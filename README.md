@@ -17,7 +17,7 @@ int main() {
 
     for(int i = 0; i < n; i++) {
         printf("\nEnter details for student %d (Name, RollNo, Percentage):\n", i + 1);
-        scanf("%s", s[i].name);
+        scanf("%s", &s[i].name);
         scanf("%d", &s[i].rollno);      
         scanf("%f", &s[i].percentage);  
     }
